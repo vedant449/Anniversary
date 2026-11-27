@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.netlify/
+Anniversary-site.zip
+public/images/
+public/music/
+pic *.jpeg
+Song.mpeg
+Tum Se Hi Jab We Met 128 Kbps.mp3
